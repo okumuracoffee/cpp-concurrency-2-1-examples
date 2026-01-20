@@ -1,0 +1,26 @@
+cat > .gitignore << 'EOF'
+# build outputs
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+*.cmake
+compile_commands.json
+
+# IDE
+.vscode/
+.idea/
+
+# macOS
+.DS_Store
+
+# binaries (optional; if you want to keep them out even when built in-tree)
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+EOF
